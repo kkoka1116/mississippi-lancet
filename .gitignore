@@ -1,0 +1,68 @@
+# --- Data: raw, interim, and processed files are NOT versioned ---
+# Rationale: many sources have restrictive licenses, files are large,
+# and the download scripts in scripts/01_download/ are authoritative.
+# The README.md files inside each data/ subdirectory ARE tracked
+# (see the negation patterns below) so the directory shape persists.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/README.md
+!data/interim/README.md
+!data/processed/README.md
+!data/README.md
+
+# --- R / renv ---
+# Lockfile (renv.lock) IS tracked. The library is not — it's machine-
+# specific and reconstructable via renv::restore().
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# --- Quarto build artifacts ---
+/.quarto/
+manuscript/.quarto/
+manuscript/manuscript_files/
+manuscript/manuscript_cache/
+*_files/
+*_cache/
+
+# --- Figures: generated during render are not tracked.
+# A curated subset for the manuscript may be committed later under
+# figures/final/ — leave that path negated when we get there. ---
+figures/*
+!figures/README.md
+
+# --- Outputs: rendered PDFs during development are not tracked.
+# The final approved PDF will be committed manually before submission. ---
+outputs/*.pdf
+outputs/*.tex
+outputs/*.log
+outputs/*.aux
+
+# --- Environment / secrets ---
+.Renviron
+.env
+.env.local
+
+# --- Editor / OS junk ---
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# --- Python (in case any helper scripts use it) ---
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,16 @@
+# Copy this file to .Renviron and fill in real values. .Renviron is gitignored.
+# After editing .Renviron, restart R for the variables to be picked up.
+
+# U.S. Census Bureau API key. Free, instant signup at:
+#   https://api.census.gov/data/key_signup.html
+# Used by the tidycensus package for ACS pulls.
+CENSUS_API_KEY=your_census_api_key_here
+
+# Optional: data.cms.gov has a public Socrata API. An app token is not
+# required for low-volume queries but lifts the rate limit substantially.
+# Signup: https://data.cms.gov/profile/app_tokens
+CMS_APP_TOKEN=
+
+# Optional: ProPublica Nonprofit Explorer API has no key requirement as of
+# 2024, but if that changes, this is where the key would live.
+PROPUBLICA_API_KEY=
