@@ -112,6 +112,22 @@ This is week 1 of the project: the scaffolding sprint. Download scripts
 exist as runnable skeletons; the analysis itself lands in weeks 2 through 4.
 A live status checklist is in this README's git history.
 
+### Week 1 verification status
+
+The scaffolding was assembled on a machine without R, Quarto, or LaTeX
+installed locally, so the pipeline has been verified statically (file
+layout, Makefile parses, scripts source the shared helpers) but **not yet
+executed end-to-end**. To complete the week 1 sanity check, on a machine
+with R + Quarto + LaTeX installed:
+
+```bash
+make setup     # installs the R package stack, snapshots renv.lock
+make all       # should produce outputs/final.pdf with placeholder sections
+```
+
+If `make setup` succeeds, commit the resulting `renv.lock`. If `make all`
+renders a PDF, the week 1 deliverables are complete.
+
 ## Affiliation
 
 Conducted in collaboration with the Program in Global Surgery and Social
