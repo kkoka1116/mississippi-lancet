@@ -1,0 +1,41 @@
+project:
+  title: "Mississippi Lancet Commission"
+  # Don't render the README as part of the project — it's a repo-level doc,
+  # not a manuscript chapter.
+  render:
+    - manuscript/manuscript.qmd
+  # Build artifacts go here, not next to source files.
+  output-dir: outputs
+
+# Default format for `quarto render` invocations that don't specify one.
+format:
+  pdf:
+    documentclass: article
+    papersize: letter
+    fontsize: 11pt
+    geometry:
+      - margin=1in
+    # Use the default LaTeX engine; switch to xelatex if we need non-Latin
+    # glyphs or custom OpenType fonts later.
+    pdf-engine: pdflatex
+    # Number sections so we can cross-reference indicators by number.
+    number-sections: true
+    toc: true
+    toc-depth: 2
+    # Bibliography lives next to the manuscript.
+    bibliography: manuscript/references.bib
+    cite-method: biblatex
+    biblio-style: numeric
+    # Keep intermediate .tex around during development so we can debug
+    # LaTeX errors. Remove before final submission if desired.
+    keep-tex: true
+
+execute:
+  # Cache R chunk output so iterating on prose doesn't trigger expensive
+  # rerenders. Set to false when validating end-to-end reproducibility.
+  cache: true
+  # Don't echo code into the PDF — this is a manuscript, not a methods paper.
+  # Override per-chunk where the code IS the point.
+  echo: false
+  warning: false
+  message: false

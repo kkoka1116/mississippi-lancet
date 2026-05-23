@@ -1,0 +1,96 @@
+---
+title: "Applying the Lancet Commission on Global Surgery Framework to Mississippi"
+subtitle: "A Subnational Pilot in the United States"
+author:
+  - name: "Krishna Koka"
+    affiliations:
+      - name: "Independent — in collaboration with the Program in Global Surgery and Social Change (PGSSC), Harvard Medical School / Boston Children's Hospital"
+date: today
+abstract: |
+  PLACEHOLDER. The Lancet Commission on Global Surgery (2015) established a
+  six-indicator framework for measuring surgical, obstetric, and anesthesia
+  care in low- and middle-income countries. This analysis applies the
+  framework to Mississippi, asking whether a tool designed for LMIC
+  benchmarking surfaces structural gaps in U.S. subnational surgical
+  systems that domestic measurement frameworks do not.
+keywords:
+  - Lancet Commission on Global Surgery
+  - Mississippi
+  - Surgical access
+  - Health systems
+  - Subnational analysis
+---
+
+```{r setup}
+#| include: false
+# Project-wide setup chunk. Loads packages and registers paths used by
+# downstream chunks. Individual analysis chunks should not re-load these.
+library(here)
+library(tidyverse)
+library(sf)
+library(gt)
+
+# Reproducibility: every chunk that draws a random sample, bootstraps, or
+# permutes should call set.seed() with this constant before doing so.
+PROJECT_SEED <- 20260523L
+```
+
+# Introduction
+
+PLACEHOLDER. The case for treating one U.S. state as the unit of analysis,
+the choice of Mississippi specifically, and the contribution of subnational
+LMIC-framework application.
+
+# Methodology
+
+PLACEHOLDER. The six Lancet indicators, how each was operationalized in
+the Mississippi context, data sources, joins, and analytic choices. Refer
+to `data/README.md` for the full data-source inventory and to
+`scripts/04_analyze/` for the per-indicator computation.
+
+# Results
+
+## Indicator 1 — Access to timely essential surgery
+
+PLACEHOLDER. Two-hour access to a Bellwether-capable facility, by county,
+weighted by population. Insert figure, table, and prose.
+
+## Indicator 2 — Specialist surgical workforce density
+
+PLACEHOLDER. Surgeons, anesthesiologists, and obstetricians per 100,000
+population. County-level map and ranked table.
+
+## Indicator 3 — Surgical volume
+
+PLACEHOLDER. Procedures per 100,000, by category, comparing Mississippi to
+the U.S. average and to LCoGS minimum-volume benchmarks.
+
+## Indicator 4 — Perioperative mortality
+
+PLACEHOLDER. Inpatient mortality following major surgery, derived from
+Hospital Compare. Risk-adjusted where possible.
+
+## Indicator 5 — Protection against impoverishing expenditure
+
+PLACEHOLDER. Share of Mississippi households for whom a surgical episode
+would cross the 10%-of-income threshold, conditional on insurance status.
+
+## Indicator 6 — Protection against catastrophic expenditure
+
+PLACEHOLDER. Share of households for whom a surgical episode would cross
+the 40%-of-nonfood-spending threshold.
+
+# Synthesis
+
+PLACEHOLDER. What the LCoGS framework surfaced about Mississippi that
+domestic measurement frameworks (AHRQ, CMS quality measures) did not.
+
+# Limitations
+
+PLACEHOLDER. Indicator-specific data limitations, the subnational vs.
+national interpretation gap, and the boundaries of generalizability.
+
+# References
+
+::: {#refs}
+:::
